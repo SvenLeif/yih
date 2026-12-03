@@ -141,10 +141,10 @@ Every volume uses the same skeleton, so a learner always knows where they are:
 
 ## 9. From curriculum to income: jobs
 
-The list in `jobs_254/` holds 230 postings (the target was 254; Firecrawl credits ran out).
+The list in `jobs_254/` holds 254 postings (230 from Firecrawl, then 24 from web search).
 
-- **Brazil fit:** 32 open to Brazil, 9 LATAM, 1 worldwide. Most of the rest are remote roles in the US.
-- **Mapping:** postings are mapped to the agentic clusters in §2. Few or no postings were found for FPGA, MCP/A2A or kernel-observability titles.
+- **Brazil fit:** 44 open to Brazil, 14 LATAM, 1 worldwide. Most of the rest are remote roles in the US.
+- **Mapping:** postings are mapped to the agentic clusters in §2. FPGA (2), MCP/A2A (3) and kernel-observability (7) stay thin.
 - **Use:** apply first where your current rung's evidence keys (`EV-RLxxx-S0` or `-S1`) already pass at 80%.
 - **Check before applying:** about half came from aggregators, so confirm each one is still open on the employer's own board. See `jobs_254/jobs_summary.md` for the top 20 fits.
 

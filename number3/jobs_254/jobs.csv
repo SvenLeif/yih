@@ -229,3 +229,27 @@ id,title,company,location,remote_scope,role_match,seniority,posted_date,source_u
 228,"Senior Agentic AI/LLM Engineer, Coverage Intelligence",Bold Penguin Inc,Remote,remote_other,Agentic Systems Engineer,senior,2026-11-24,https://www.indeed.com/viewjob?jk=2583c65bb3a9d8f9,yes
 229,Senior AI/LLM Engineer,CENSYS,"Ann Arbor, MI",remote_other,LLM Application Engineer,senior,2026-11-23,https://www.indeed.com/viewjob?jk=6dfd7f8ecf855b24,yes
 230,AI Evaluation Engineer,Delta Exchange,Remote (India),remote_other,AI Agent Evaluation Engineer,unspecified,2026-10-05,https://jobs.workable.com/view/uJs2faH49o4KhS8KrBkZvL/remote-ai-evaluation-engineer-in-india-at-delta-exchange,yes
+231,Senior AI Platform Engineer - HexCore & Eval Systems,Dev.Pro,"São Paulo, Brazil (remote)",brazil_ok,Agent Evaluation and Reliability Engineer,senior,2026-05-14,https://apply.workable.com/devpro/jobs/view/97808E02A0,yes
+232,Senior AI Engineer,Quartile,"Remote (Brazil, PJ)",brazil_ok,Agentic Systems Engineer,senior,,https://ats.rippling.com/careers-quartile/jobs/85f6de31-3c3f-438a-a944-ffe12b956b0b,yes
+233,Especialista em Engenharia de Inteligência Artificial,Jobgether (client),Remote (Brazil),brazil_ok,AI Agent Evaluation Engineer,unspecified,,https://jobs.lever.co/jobgether/021514df-5fc2-4e29-a188-4712cb5c101d,yes
+234,Senior AI Engineer,Jobgether (client),Remote (Brazil),brazil_ok,AI Agent Evaluation Engineer,senior,,https://jobs.lever.co/jobgether/b5e886bd-e609-4aab-9b02-edd1dd9f71c3,yes
+235,"[Job- 32285] Senior AI Engineer, Brazil",CI&T,Remote (Brazil),brazil_ok,Agentic Systems Engineer,senior,,https://jobs.lever.co/ciandt/33476e73-cc4f-4707-9c0b-c692dc05d466,yes
+236,"[Job - 32269] AI Engineer (Senior), Brazil",CI&T,Remote (Brazil),brazil_ok,Agentic Systems Engineer,senior,,https://jobs.lever.co/ciandt/439684e2-2efd-4c48-aa24-5d54c633fd9f,yes
+237,Agentic AI Engineer,JobTarget (client),Brazil,brazil_ok,Agentic Systems Engineer,unspecified,,https://www.jobtarget.com/jobs/jt-nghcc6qdvp/agentic-ai-engineer-brazil,yes
+238,"Lead AI Engineer (Brazil, remote)",Sierra,Remote (Brazil),brazil_ok,Agentic Systems Engineer,lead,,https://www.remoterocketship.com/company/sierra-ai/jobs/lead-ai-engineer-brazil-remote-2/,yes
+239,Full-Stack AI engineer (Brazil),Connectly,Brazil (São Paulo preferred),brazil_ok,LLM Application Engineer,unspecified,,https://jobs.lever.co/connectly/ba13b5cc-24d1-452a-9bff-0312a409e00c,yes
+240,Forward Deployed Engineer – Agentic AI,aijobs.net (client),Brazil,brazil_ok,Agentic Systems Engineer,unspecified,,https://aijobs.net/job/forward-deployed-engineer-agentic-ai-brazil-294875/,yes
+241,Staff AI Engineer,Jobgether (client),Remote (Brazil),brazil_ok,Agentic Systems Engineer,staff,,https://jobs.lever.co/jobgether/9b26e669-9a63-4b7d-8f2a-cc1d293ae9dc,yes
+242,Senior GenAI Engineer,Jobgether (client),Remote (Brazil),brazil_ok,LLM Application Engineer,senior,,https://jobs.lever.co/jobgether/c285a052-655e-4ab4-8723-d403d7ed8b7e,yes
+243,Senior AI / LLM Evaluation Engineer,Ruzora,"Remote (LATAM, Brazil residents eligible)",latam,AI Agent Evaluation Engineer,senior,,https://torre.ai/post/OdvM5X9w-ruzora-senior-ai-llm-evaluation-engineer,yes
+244,AI Engineer - LATAM,Space Inch,"Remote (LATAM, São Paulo-based)",latam,related: applied AI engineer,mid,,https://apply.workable.com/spaceinch/jobs/view/3B9B02C969,yes
+245,Senior AI/LLM Engineer - Remote LATAM,Dice (client),Remote (LATAM),latam,LLM Application Engineer,senior,,https://www.dice.com/job-detail/ce4dc37f-8431-4555-a5ff-5ef62ffc0cb4,yes
+246,Sr Machine Learning Engineer (Remote - LATAM Based),Built In (client),Remote (LATAM),latam,related: ML infra / AI platform,senior,,https://builtin.com/job/sr-machine-learning-engineer-remote-latam-based/7998226,yes
+247,AI Engineer,Azumo,Remote (LATAM),latam,related: applied AI engineer,unspecified,,https://remotive.com/remote/jobs/artificial-intelligence/ai-engineer-5960908,yes
+248,"AI Inference Engineer (vLLM, Kubernetes)",Future Fit AI,Remote (Portuguese + English; location to confirm),unknown,Inference Engineer,senior,,https://www.careers-page.com/future-fit/job/3WR79758,yes
+249,FPGA Engineer,Cerebras,"Sunnyvale, CA",onsite,FPGA ML Inference Engineer,unspecified,2026-08-07,https://jobs.eclipse.capital/companies/cerebras-2/jobs/89083146-fpga-engineer,yes
+250,"Senior AI Engineer, Agentic Platform (MCP)",Dice (client),Remote (US),remote_other,Agent Protocol Interoperability Engineer,senior,,https://www.dice.com/job-detail/fa59156d-7415-44af-bc24-c928e24b4b4b,yes
+251,Senior Python Software Engineer (MCP & AI Agents),CoolPeople,Remote (restrictions apply),remote_other,Agent Protocol Interoperability Engineer,senior,,https://arc.dev/remote-jobs/j/coolpeople-senior-python-software-engineer-mcp-ai-agents-o56b4u3cyw,yes
+252,Principal FPGA Engineer,Freeform,"Los Angeles, CA",onsite,FPGA ML Inference Engineer,principal,2026-06-10,https://jobs.8vc.com/companies/freeform-2/jobs/82286039-principal-fpga-engineer,yes
+253,Freelance Agent Evaluation Engineer,Toloka / Mindrift,Remote (part-time),remote_other,AI Agent Evaluation Engineer,unspecified,,https://apply.workable.com/toloka-ai/jobs/view/5D065DCE98,yes
+254,"AI Evaluation Engineer (Python, QA or Security)",Toloka / Mindrift,Remote (part-time),remote_other,Evaluation and Safety Engineer,unspecified,,https://apply.workable.com/toloka-ai/jobs/view/A02CC37662,yes
